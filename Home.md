@@ -1,7 +1,5 @@
-Welcome to the dusty-acorn wiki!
-
 ## What is Dusty-ACorn?
-tl;dr ... Acronym for Dusty Air Corner. Hardware/software project to bring air quality closer to pre-schoolers.
+tl;dr ... **Acronym for Dusty Air Corner. Hardware/software project to bring air quality closer to pre-schoolers.**
 
 Air quality is often portrayed as a difficult subject where only specialists are able to participate in the discussion. However, we all breath the same air and therefore we all have a stake in understanding why the quality of the air changes and what can we do to mitigate adverse changes.
 
