@@ -17,4 +17,4 @@ The main goals of the enclosure were:
 - Safe to be used by small hands
 
 The result was a rectangular profile with coloured shapes sticking out the front for each sensor. The colours were replicated on the screen by the second version of the visualisation.
-![Dusty-ACorn v1](./Dusty-ACorn_prototype_4.pdf)
+![Dusty-ACorn v1](./Dusty-ACorn_prototype_4.jpg)
